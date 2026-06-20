@@ -1,5 +1,5 @@
 <a href="https://www.credly.com/badges/a62f92ac-98e3-4010-94e7-938c0b1a5e18/public_url">
-  <img src="qiskit-global-summer-school-2025-quantum-excellence.png" alt="Qiskit Global Summer School 2025 Quantum Excellence badge" width="80" align="right">
+  <img src="qiskit-global-summer-school-2025-quantum-excellence.png" alt="Qiskit Global Summer School 2025 Quantum Excellence badge" width="50" align="right">
 </a>
 
 # QGSS 2025 Labs
